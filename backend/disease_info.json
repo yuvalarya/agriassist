@@ -1,0 +1,139 @@
+{
+  "Bacterial_leaf_blight": {
+    "en": {
+      "causes": [
+        "Bacterial infection caused by Xanthomonas oryzae.",
+        "High humidity and standing water in fields.",
+        "Use of infected seeds or plant residues."
+      ],
+      "treatment": [
+        "Use resistant rice varieties.",
+        "Apply copper-based bactericides if infection spreads.",
+        "Remove infected plants to stop further spread."
+      ],
+      "precautions": [
+        "Use certified disease-free seeds.",
+        "Avoid excessive nitrogen fertilizers.",
+        "Maintain proper drainage in the field."
+      ]
+    },
+    "hi": {
+      "causes": [
+        "ज़ैंथोमोनास ओराइज़े नामक बैक्टीरिया से होने वाला संक्रमण।",
+        "अधिक नमी और खेत में पानी जमा रहना।",
+        "संक्रमित बीज या फसल अवशेषों का उपयोग।"
+      ],
+      "treatment": [
+        "रोग प्रतिरोधी धान की किस्मों का उपयोग करें।",
+        "आवश्यक होने पर कॉपर आधारित बैक्टीरिसाइड का छिड़काव करें।",
+        "संक्रमित पौधों को हटा दें।"
+      ],
+      "precautions": [
+        "प्रमाणित रोग-मुक्त बीज का उपयोग करें।",
+        "अधिक नाइट्रोजन उर्वरक से बचें।",
+        "खेत में उचित जल निकासी बनाए रखें।"
+      ]
+    }
+  },
+
+  "Brown_spot": {
+    "en": {
+      "causes": [
+        "Fungal infection caused by Bipolaris oryzae.",
+        "Poor soil nutrition, especially potassium deficiency.",
+        "High humidity and warm temperature."
+      ],
+      "treatment": [
+        "Apply fungicides such as Mancozeb or Propiconazole.",
+        "Improve soil fertility with balanced nutrients.",
+        "Remove severely infected leaves."
+      ],
+      "precautions": [
+        "Maintain balanced fertilization.",
+        "Ensure proper spacing between plants.",
+        "Regularly monitor crop health."
+      ]
+    },
+    "hi": {
+      "causes": [
+        "बाइपोलारिस ओराइज़े नामक फंगस से संक्रमण।",
+        "मिट्टी में पोषक तत्वों की कमी, विशेषकर पोटाश की कमी।",
+        "अधिक नमी और गर्म तापमान।"
+      ],
+      "treatment": [
+        "मैनकोजेब या प्रोपिकोनाजोल जैसे फफूंदनाशकों का उपयोग करें।",
+        "संतुलित उर्वरक का प्रयोग करें।",
+        "अत्यधिक संक्रमित पत्तियों को हटा दें।"
+      ],
+      "precautions": [
+        "संतुलित उर्वरक प्रबंधन करें।",
+        "पौधों के बीच उचित दूरी रखें।",
+        "फसल की नियमित निगरानी करें।"
+      ]
+    }
+  },
+
+  "Leaf_smut": {
+    "en": {
+      "causes": [
+        "Fungal disease caused by Entyloma oryzae.",
+        "High humidity and dense crop canopy.",
+        "Poor field sanitation."
+      ],
+      "treatment": [
+        "Apply recommended fungicides.",
+        "Remove infected plant debris.",
+        "Improve air circulation in the crop field."
+      ],
+      "precautions": [
+        "Avoid overcrowded planting.",
+        "Maintain field hygiene.",
+        "Monitor crops regularly."
+      ]
+    },
+    "hi": {
+      "causes": [
+        "एंटिलोमा ओराइज़े नामक फंगस के कारण होने वाली बीमारी।",
+        "अधिक नमी और घनी फसल।",
+        "खेत की खराब स्वच्छता।"
+      ],
+      "treatment": [
+        "अनुशंसित फफूंदनाशकों का उपयोग करें।",
+        "संक्रमित पौध अवशेषों को हटाएं।",
+        "फसल में हवा का प्रवाह बेहतर बनाएं।"
+      ],
+      "precautions": [
+        "पौधों को बहुत घना न लगाएं।",
+        "खेत को साफ रखें।",
+        "फसल की नियमित जांच करें।"
+      ]
+    }
+  },
+
+  "Healthy": {
+    "en": {
+      "causes": [
+        "No disease detected on the leaf."
+      ],
+      "treatment": [
+        "No treatment required."
+      ],
+      "precautions": [
+        "Maintain proper irrigation and fertilization.",
+        "Regularly monitor crops for early disease detection."
+      ]
+    },
+    "hi": {
+      "causes": [
+        "पत्ती में कोई बीमारी नहीं पाई गई।"
+      ],
+      "treatment": [
+        "किसी उपचार की आवश्यकता नहीं है।"
+      ],
+      "precautions": [
+        "सही सिंचाई और उर्वरक प्रबंधन बनाए रखें।",
+        "बीमारियों की समय-समय पर जांच करते रहें।"
+      ]
+    }
+  }
+}
