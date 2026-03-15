@@ -1,0 +1,7 @@
+{
+  "name": "AgriAssist",
+  "description": "An end-to-end agricultural support platform for rice farmers, featuring AI-powered leaf disease detection, post-harvest guidance, and direct-to-consumer marketplace concepts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
